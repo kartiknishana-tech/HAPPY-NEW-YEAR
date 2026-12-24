@@ -1,0 +1,837 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For NISHTHA ❤️ | Our New Year</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --pink: #ffb6ca;
+  --rose: #e98ba8;
+  --cream: #fff2ed;
+  --wine: #5a233b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 20%, #492033 0%, transparent 55%),
+    linear-gradient(145deg, #100b13, #26101e 55%, #100b13);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.screen.active {
+  display: flex;
+  animation: appear 1s ease both;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  width: min(100%, 620px);
+  margin: auto;
+  position: relative;
+  z-index: 3;
+}
+
+.eyebrow {
+  color: #f4b2c8;
+  letter-spacing: 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-bottom: 23px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(37px, 8vw, 68px);
+  line-height: 1.2;
+  color: #ffe4e9;
+}
+
+h2 {
+  font-size: clamp(27px, 6vw, 40px);
+  color: #ffe1e8;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: #ffb0c8;
+  font-size: clamp(43px, 10vw, 70px);
+}
+
+.description {
+  color: #e9cbd5;
+  line-height: 1.9;
+  font-size: 15px;
+  max-width: 440px;
+  margin: 20px auto 0;
+}
+
+button.main-btn {
+  border: 1px solid #f6a9c1;
+  background: linear-gradient(120deg, #bd597e, #8d3559);
+  color: white;
+  padding: 14px 29px;
+  border-radius: 40px;
+  font-size: 14px;
+  letter-spacing: .5px;
+  margin-top: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 30px #dc72934a;
+  transition: .3s;
+}
+
+button.main-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 35px #f18cae75;
+}
+
+.heart-symbol {
+  font-size: 64px;
+  display: block;
+  margin: 20px 0;
+  filter: drop-shadow(0 0 20px #ff8cad);
+  animation: heartbeat 1.6s infinite;
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* Background stars */
+
+#stars, #fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  background: #ffe5ec;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .15; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.5); }
+}
+
+/* Floating hearts */
+
+.floating {
+  position: fixed;
+  bottom: -35px;
+  z-index: 1;
+  pointer-events: none;
+  animation: float 8s linear forwards;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Welcome */
+
+.welcome-icon {
+  font-size: 85px;
+  margin: 15px 0 25px;
+  animation: heartbeat 2s infinite;
+}
+
+/* New year */
+
+.year {
+  font-size: clamp(65px, 17vw, 125px);
+  color: #f9c1d2;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 0 0 40px #ed8ba5;
+  line-height: 1.3;
+}
+
+.sparkle {
+  font-size: 28px;
+  color: #ffd6a8;
+}
+
+/* Reasons */
+
+.reason-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.reason {
+  border: 1px solid #b76c83;
+  background: #ffffff0b;
+  padding: 19px 15px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.reason .emoji {
+  font-size: 25px;
+  display: block;
+  margin-bottom: 9px;
+}
+
+.reason p {
+  color: #f1d5de;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.reason:last-child {
+  grid-column: 1 / -1;
+}
+
+/* Envelope */
+
+.envelope {
+  width: 180px;
+  height: 125px;
+  margin: 40px auto 20px;
+  background: linear-gradient(135deg, #f6c6d2, #ce7795);
+  position: relative;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 0 45px #f18cab55;
+  transition: .4s;
+}
+
+.envelope:hover {
+  transform: translateY(-8px);
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 72px solid #fce0e6;
+  transform-origin: top;
+  transition: .5s;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+  opacity: 0;
+}
+
+.seal {
+  width: 35px;
+  height: 35px;
+  background: #963a5a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+  margin-top: 15px;
+}
+
+/* Letter */
+
+.letter {
+  background: linear-gradient(145deg, #fff8f1, #fbe9e8);
+  color: #653a47;
+  padding: 30px 24px;
+  border-radius: 5px;
+  border: 1px solid #e6b7bc;
+  box-shadow: 0 15px 50px #0005;
+  max-width: 490px;
+  width: 100%;
+  margin: 25px auto 0;
+  text-align: left;
+  animation: appear 1s ease;
+  position: relative;
+}
+
+.letter::before {
+  content: "♡";
+  position: absolute;
+  right: 18px;
+  top: 7px;
+  font-size: 36px;
+  color: #e9a4b6;
+}
+
+.letter h2 {
+  font-family: 'Great Vibes', cursive;
+  color: #b44f70;
+  font-size: 39px;
+  margin-bottom: 20px;
+}
+
+.letter p {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 13px;
+  color: #684653;
+}
+
+.signature {
+  text-align: right;
+  font-family: 'Great Vibes', cursive;
+  font-size: 27px;
+  color: #ad486b;
+  margin-top: 20px;
+}
+
+/* Final */
+
+.final-card {
+  border: 1px solid #bc758b;
+  background: #ffffff09;
+  border-radius: 25px;
+  padding: 32px 22px;
+  backdrop-filter: blur(12px);
+}
+
+.final-text {
+  color: #f4d5de;
+  font-size: 15px;
+  line-height: 2;
+  margin-top: 20px;
+}
+
+.footer {
+  color: #c997a8;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+}
+
+/* Mobile */
+
+@media(max-width: 450px) {
+  .reason-grid {
+    grid-template-columns: 1fr;
+  }
+  .reason:last-child {
+    grid-column: auto;
+  }
+  .letter {
+    padding: 25px 19px;
+  }
+  .description {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+<canvas id="fireworks"></canvas>
+
+<!-- SCREEN 1: WELCOME -->
+
+<section class="screen active" id="s1">
+  <div class="container">
+
+    <div class="eyebrow">✧ A LITTLE SOMETHING FOR SOMEONE SPECIAL ✧</div>
+
+    <div class="welcome-icon">💗</div>
+
+    <p class="script">For my Jaanu</p>
+
+    <h1>Hey, NISHTHA!</h1>
+
+    <p class="description">
+      Before this year ends, I have a little surprise
+      for the most special person in my life.
+      <br><br>
+      This little corner of the internet belongs
+      to you and only you. 🥹
+    </p>
+
+    <button class="main-btn" onclick="next(2)">
+      Open Your Surprise ♡
+    </button>
+
+    <div class="footer">MADE WITH LOVE · JUST FOR YOU</div>
+  </div>
+</section>
+
+
+<!-- SCREEN 2: NEW YEAR -->
+
+<section class="screen" id="s2">
+  <div class="container">
+
+    <div class="eyebrow">✧ A NEW CHAPTER BEGINS ✧</div>
+
+    <span class="sparkle">✦ &nbsp; ✧ &nbsp; ✦</span>
+
+    <h1>Happy New Year</h1>
+
+    <div class="year">2027</div>
+
+    <div class="heart-symbol">❤️</div>
+
+    <p class="description">
+      Another year, another 365 days of possibilities.
+      <br>
+      And if there's one person I want beside me
+      through all of it, it's you, NISHTHA.
+      <br><br>
+      Here's to more memories, more laughter
+      and a little more love every single day.
+    </p>
+
+    <button class="main-btn" onclick="next(3)">
+      There's Something I Want To Tell You 💌
+    </button>
+
+  </div>
+</section>
+
+
+<!-- SCREEN 3: WHY YOU ARE SPECIAL -->
+
+<section class="screen" id="s3">
+  <div class="container">
+
+    <div class="eyebrow">✧ A FEW THINGS ABOUT YOU ✧</div>
+
+    <p class="script">My favourite person</p>
+
+    <h2>Why You're So Special ❤️</h2>
+
+    <p class="description">
+      I could write a thousand reasons,
+      but here are just a few.
+    </p>
+
+    <div class="reason-grid">
+
+      <div class="reason">
+        <span class="emoji">🥹</span>
+        <p>Your smile has a way of making even my worst days better.</p>
+      </div>
+
+      <div class="reason">
+        <span class="emoji">🫶</span>
+        <p>You make the simplest moments feel like beautiful memories.</p>
+      </div>
+
+      <div class="reason">
+        <span class="emoji">🌷</span>
+        <p>Your little things, your talks and your adorable ways mean so much.</p>
+      </div>
+
+      <div class="reason">
+        <span class="emoji">💗</span>
+        <p>You make me feel lucky just by being a part of my life.</p>
+      </div>
+
+      <div class="reason">
+        <span class="emoji">♾️</span>
+        <p>And honestly, I wouldn't trade what we have for anything.</p>
+      </div>
+
+    </div>
+
+    <button class="main-btn" onclick="next(4)">
+      One More Thing, Jaanu 💕
+    </button>
+
+  </div>
+</section>
+
+
+<!-- SCREEN 4: ENVELOPE -->
+
+<section class="screen" id="s4">
+  <div class="container">
+
+    <div class="eyebrow">✧ SOMETHING FROM MY HEART ✧</div>
+
+    <p class="script">A little letter</p>
+
+    <h2>For My NISHTHA</h2>
+
+    <p class="description">
+      There are some things that are better
+      expressed through words.
+      <br><br>
+      So, I wrote something for you.
+    </p>
+
+    <div class="envelope" id="envelope" onclick="openLetter()">
+      <div class="seal">♥</div>
+    </div>
+
+    <p style="font-size:12px;color:#e6aabd;letter-spacing:1px">
+      TAP THE ENVELOPE TO OPEN YOUR LETTER
+    </p>
+
+    <div id="letterBox" style="display:none;">
+
+      <div class="letter">
+
+        <h2>My Dearest Jaanu,</h2>
+
+        <p>
+          Happiest New Year, my love! ❤️
+        </p>
+
+        <p>
+          You know what? I don't think you realise
+          how special you really are to me.
+          You're not just someone in my life;
+          you've become one of the most beautiful
+          parts of it.
+        </p>
+
+        <p>
+          I don't know how to explain it perfectly,
+          but having you around makes things feel
+          a little lighter, a little happier and
+          so much more beautiful.
+        </p>
+
+        <p>
+          I love your smile, your little talks,
+          your craziness, your cute moments and
+          even the little things you probably
+          don't notice about yourself.
+        </p>
+
+        <p>
+          As we step into 2027, I wish you all
+          the happiness in the world. I hope you
+          achieve everything you've been dreaming
+          of. I hope you smile more, worry less
+          and always remember how precious you are.
+        </p>
+
+        <p>
+          I don't expect every day to be perfect.
+          I just hope that whatever this new year
+          brings, we keep making beautiful memories,
+          supporting each other and being there
+          for one another.
+        </p>
+
+        <p>
+          Thank you for being YOU, NISHTHA.
+          Thank you for making my world a little
+          more special.
+        </p>
+
+        <p>
+          And if I could make just one wish
+          for this new year, it would be that
+          you always have reasons to smile
+          and never forget how much you mean to me.
+        </p>
+
+        <p>
+          Here's to you, to us and to all the
+          beautiful moments waiting for us. 🥂
+        </p>
+
+        <div class="signature">
+          With all my love,<br>
+          Your Person ❤️
+        </div>
+
+      </div>
+
+      <button class="main-btn" onclick="next(5)">
+        One Last Surprise, Jaanu ✨
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SCREEN 5: FINAL -->
+
+<section class="screen" id="s5">
+  <div class="container">
+
+    <div class="final-card">
+
+      <div class="eyebrow">✧ MY WISH FOR YOU ✧</div>
+
+      <div class="heart-symbol">💗</div>
+
+      <p class="script">Happy New Year</p>
+
+      <h1>NISHTHA ❤️</h1>
+
+      <p class="final-text">
+        May 2027 be as beautiful as your smile,
+        as magical as your heart and as wonderful
+        as the happiness you bring into my life.
+        <br><br>
+        May all your dreams come true,
+        may you find countless reasons to smile
+        and may life always be kind to you.
+        <br><br>
+        I hope this year gives us a million
+        more reasons to laugh, love and
+        make memories together.
+        <br><br>
+        No matter how many years pass,
+        you will always be someone
+        incredibly special to me.
+        <br><br>
+        <strong>I LOVE YOU, JAANU! 🥹❤️</strong>
+      </p>
+
+      <div class="heart-symbol">💞</div>
+
+      <p class="script" style="font-size:35px">
+        You & Me, Always.
+      </p>
+
+    </div>
+
+    <div class="footer">
+      A LITTLE PIECE OF MY HEART · MADE JUST FOR NISHTHA
+    </div>
+
+    <button class="main-btn" onclick="restart()">
+      Relive Our Little Surprise ♡
+    </button>
+
+  </div>
+</section>
+
+
+<script>
+
+// CREATE BACKGROUND STARS
+
+const starContainer = document.getElementById("stars");
+
+for(let i = 0; i < 90; i++) {
+  const star = document.createElement("div");
+  star.className = "star";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.animationDelay = Math.random() * 4 + "s";
+  starContainer.appendChild(star);
+}
+
+
+// FLOATING HEARTS
+
+const heartEmojis = ["♡", "💕", "💗", "✨", "♥"];
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating";
+
+  heart.innerHTML =
+    heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (13 + Math.random() * 20) + "px";
+  heart.style.color = "#ff9fbd";
+  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 600);
+
+
+// SCREEN NAVIGATION
+
+function next(number) {
+  document.querySelectorAll(".screen").forEach(screen => {
+    screen.classList.remove("active");
+  });
+
+  document.getElementById("s" + number).classList.add("active");
+
+  window.scrollTo(0, 0);
+
+  if(number === 5) {
+    startFireworks();
+  }
+}
+
+
+// OPEN LETTER
+
+function openLetter() {
+  const envelope = document.getElementById("envelope");
+  const letterBox = document.getElementById("letterBox");
+
+  envelope.classList.add("open");
+
+  setTimeout(() => {
+    envelope.style.display = "none";
+    letterBox.style.display = "block";
+  }, 450);
+}
+
+
+// RESTART
+
+function restart() {
+  const envelope = document.getElementById("envelope");
+  const letterBox = document.getElementById("letterBox");
+
+  envelope.style.display = "flex";
+  envelope.classList.remove("open");
+
+  letterBox.style.display = "none";
+
+  next(1);
+}
+
+
+// FIREWORKS
+
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+let animationRunning = false;
+let fireworksInterval;
+
+function resizeCanvas() {
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = window.innerWidth * dpr;
+  canvas.height = window.innerHeight * dpr;
+  canvas.style.width = window.innerWidth + "px";
+  canvas.style.height = window.innerHeight + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+function burst(x, y) {
+  const colors = ["#ffabc6", "#ffe1b4", "#fff0f5", "#e78bb2"];
+
+  for(let i = 0; i < 45; i++) {
+    const angle = Math.random() * Math.PI * 2;
+    const speed = Math.random() * 4 + 1;
+
+    particles.push({
+      x, y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      life: 1,
+      color: colors[Math.floor(Math.random() * colors.length)]
+    });
+  }
+}
+
+function animateFireworks() {
+  if(!animationRunning) return;
+
+  ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+  particles.forEach((p, index) => {
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += 0.025;
+    p.life -= 0.012;
+
+    ctx.globalAlpha = Math.max(0, p.life);
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+    ctx.fill();
+
+    if(p.life <= 0) {
+      particles.splice(index, 1);
+    }
+  });
+
+  ctx.globalAlpha = 1;
+
+  requestAnimationFrame(animateFireworks);
+}
+
+function startFireworks() {
+  if(animationRunning) return;
+
+  animationRunning = true;
+
+  burst(window.innerWidth * 0.25, window.innerHeight * 0.3);
+  burst(window.innerWidth * 0.75, window.innerHeight * 0.25);
+
+  animateFireworks();
+
+  fireworksInterval = setInterval(() => {
+    burst(
+      Math.random() * window.innerWidth,
+      Math.random() * window.innerHeight * 0.55
+    );
+  }, 850);
+}
+
+</script>
+
+</body>
+</html>
